@@ -1,0 +1,52 @@
+/* Configuration de base */
+html {
+    scroll-behavior: smooth;
+}
+
+/* 🌟 EFFET CLAIR-OBSCUR CINÉMATOGRAPHIQUE POUR TON PORTRAIT */
+.profile-container {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    background: #0B111E;
+    overflow: hidden;
+    /* Ombre portée bleu électrique pour créer le halo / l'aura digitale */
+    box-shadow: 0 0 50px -10px rgba(0, 194, 255, 0.3);
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Masquage radial : le côté gauche se fond dans le noir absolu, le côté droit reste visible */
+    mask-image: radial-gradient(circle at 75% 50%, black 30%, transparent 85%);
+    -webkit-mask-image: radial-gradient(circle at 75% 50%, black 30%, transparent 85%);
+}
+
+/* ✨ LES LIGNES LUMINEUSES FUTURISTES (AURA DIGITALE) */
+.profile-container::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    padding: 2px; /* Épaisseur de la ligne */
+    /* Dégradé lumineux qui simule la source de lumière latérale */
+    background: linear-gradient(135deg, transparent 40%, rgba(0, 194, 255, 0.6) 70%, #E5A93B 100%);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+/* ⚡ EFFETS DE FOND FLOUS (AMBIECE PREMIUM) */
+.glow-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(120px);
+    z-index: 0;
+    opacity: 0.15;
+    pointer-events: none;
+}
+.glow-blue { background: #00C2FF; width: 400px; height: 400px; }
+.glow-gold { background: #E5A93B; width: 350px; height: 350px; }

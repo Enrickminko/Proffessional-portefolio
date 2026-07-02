@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | MINKO PLEHEU SILINOU ENRICK SCHNEIDER</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-[#0B111E] text-slate-200 font-['Poppins'] overflow-x-hidden selection:bg-[#E5A93B] selection:text-[#0B111E]">
+
+    <nav class="fixed top-0 left-0 w-full z-50 bg-[#0B111E]/80 backdrop-blur-md border-b border-slate-800/50">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-['Syncopate'] text-xl tracking-wider font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#E5A93B] to-[#F3B340]">
+                PORTFOLIO
+            </a>
+            
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#home" class="hover:text-[#00C2FF] transition-colors duration-300 font-medium" data-i18n="nav-home">Accueil</a>
+                <a href="#about" class="hover:text-[#00C2FF] transition-colors duration-300 font-medium" data-i18n="nav-about">À Propos</a>
+                <a href="#services" class="hover:text-[#00C2FF] transition-colors duration-300 font-medium" data-i18n="nav-services">Services</a>
+                <a href="#skills" class="hover:text-[#00C2FF] transition-colors duration-300 font-medium" data-i18n="nav-skills">Compétences</a>
+                <a href="#projects" class="hover:text-[#00C2FF] transition-colors duration-300 font-medium" data-i18n="nav-projects">Projets</a>
+                <a href="#contact" class="hover:text-[#00C2FF] transition-colors duration-300 font-medium" data-i18n="nav-contact">Contact</a>
+            </div>
+
+            <div class="flex items-center space-x-2">
+                <button onclick="changeLanguage('fr')" id="btn-fr" class="lang-btn text-xs font-bold px-2 py-1 rounded bg-[#E5A93B] text-[#0B111E] cursor-pointer">FR</button>
+                <button onclick="changeLanguage('en')" id="btn-en" class="lang-btn text-xs font-bold px-2 py-1 rounded border border-slate-700 text-slate-400 hover:text-white cursor-pointer">EN</button>
+                <button onclick="changeLanguage('de')" id="btn-de" class="lang-btn text-xs font-bold px-2 py-1 rounded border border-slate-700 text-slate-400 hover:text-white cursor-pointer">DE</button>
+            </div>
+        </div>
+    </nav>
+    <section id="home" class="relative min-h-screen pt-20 flex items-center justify-center overflow-hidden">
+        <div class="glow-orb glow-blue top-1/4 -left-20"></div>
+        <div class="glow-orb glow-gold bottom-1/4 -right-20"></div>
+
+        <div class="max-w-7xl mx-auto px-6 w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="space-y-6 text-center md:text-left">
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight leading-tight">                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-200 to-slate-400">
+                        Minko Pleheu Silinou Enrick Schneider
+                    </span>
+                </h1>
+                <h2 class="text-2xl sm:text-3xl font-semibold text-[#00C2FF]">Full Stack Developer</h2>
+                <p class="text-slate-400 max-w-lg text-base sm:text-lg leading-relaxed" data-i18n="hero-desc">
+                    Je transforme vos visions complexes en architectures concret et palpable.je bâtis le moteur de votre croissance technologique.
+                </p>
+                <div class="pt-4 flex flex-wrap gap-4 justify-center md:justify-start">
+                    <a href="#contact" class="px-8 py-3 rounded-full bg-gradient-to-r from-[#E5A93B] to-[#F3B340] text-[#0B111E] font-semibold hover:shadow-[0_0_25px_rgba(229,169,59,0.4)] transition-all duration-300" data-i18n="hero-btn-contact">Me Contacter</a>
+                    <a href="#projects" class="px-8 py-3 rounded-full border border-slate-700 hover:border-[#00C2FF] hover:text-[#00C2FF] font-medium transition-all duration-300" data-i18n="hero-btn-work">Voir mes projets</a>
+                    <a href="assets/pdf/CV.pdf" download class="px-8 py-3 rounded-full border border-[#E5A93B] text-[#E5A93B] hover:bg-[#E5A93B]/10 font-medium transition-all duration-300">
+                        <i class="fa-solid fa-download mr-2"></i> Télécharger mon CV
+                    </a>
+                </div>
+                <div class="pt-6 flex items-center justify-center md:justify-start space-x-6 text-xl text-slate-400">
+                    <a href="https://github.com/Enrickminko" target="_blank" class="hover:text-[#00C2FF] transition-colors"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/enrick-minko-58b570258" target="_blank" class="hover:text-[#00C2FF] transition-colors"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="mailto:enrickminko@gmail.com" class="hover:text-[#E5A93B] transition-colors"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://wa.me/237690415469" target="_blank" rel="noopener noreferrer" class="hover:text-[#25D366] transition-colors"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="flex justify-center md:justify-end">
+                <div class="profile-container">
+                    <img src="assets/images/profile.jpg" alt="Enrick Schneider" class="profile-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 relative border-t border-slate-900 bg-[#0B111E]">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl" data-i18n="about-title">Presentation</h2>
+                <div class="h-1 w-20 bg-gradient-to-r from-[#E5A93B] to-[#00C2FF] mx-auto mt-4 rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
+                <div class="p-8 rounded-2xl bg-slate-900/60 border border-slate-800/80 space-y-4">
+                    <h3 class="text-lg font-bold text-white border-b border-slate-800 pb-2 tracking-wide uppercase text-[#E5A93B]">Informations</h3>
+                    <div class="space-y-3 text-sm">
+                        <div class="flex flex-col sm:flex-row sm:justify-between gap-1"><span class="text-slate-500">Nom Complet :</span><span class="text-slate-200 font-medium md:text-right">MINKO PLEHEU SILINOU ENRICK SCHNEIDER</span></div>
+                        <div class="flex justify-between"><span class="text-slate-500">Ville :</span><span class="text-slate-200 font-medium">Yaoundé</span></div>
+                        <div class="flex justify-between"><span class="text-slate-500">Localisation :</span><span class="text-slate-200 font-medium">Cameroun</span></div>
+                        <div class="flex justify-between"><span class="text-slate-500">Email :</span><a href="mailto:enrickminko@gmail.com" class="text-[#00C2FF] hover:underline font-medium">enrickminko@gmail.com</a></div>
+                        <div class="flex justify-between"><span class="text-slate-500">Statut :</span><span class="px-2 py-0.5 rounded text-xs bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-semibold">Disponible</span></div>
+                        <div class="flex justify-between items-start gap-4">
+                         <span class="text-slate-500 whitespace-nowrap">Téléphone :</span>
+                         <div class="flex flex-col items-end space-y-1">
+                         <a href="tel:+237690415469" class="text-[#00C2FF] hover:underline font-medium text-sm transition-colors">+237 690 41 54 69</a>
+                         <a href="tel:+24160354933" class="text-[#00C2FF] hover:underline font-medium text-sm transition-colors">+241 60 35 49 33</a>
+                        </div>
+                         </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-2 space-y-6">
+                    <div class="space-y-6 text-slate-400 text-lg leading-relaxed">
+                        <p data-i18n="about-p1">Je m'appelle Minko silinou Enrick Schneider, développeur Full Stack. Passionné par les défis de la Fintech, du trading et des investissements financiers, je mets ma polyvalence technique au service de vos projets les plus ambitieux.</p>
+                        <p data-i18n="about-p2">Mon approche ne se limite pas à écrire des lignes de code : j'analyse l'ensemble de vos Projets pour concevoir des applications de gestion fluides, des applications mobiles percutantes et des intégrations d'API hautement sécurisées. Ensemble, repoussons les limites du possible.</p>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-6 pt-4">
+                        <div class="p-6 rounded-2xl bg-slate-900/40 border border-slate-800 text-center hover:border-[#E5A93B] transition-colors duration-300">
+                            <span class="block text-4xl font-bold text-[#E5A93B]">2</span>
+                            <span class="text-sm text-slate-400" data-i18n="stat-exp">Années d'Expérience</span>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-slate-900/40 border border-slate-800 text-center hover:border-[#00C2FF] transition-colors duration-300">
+                            <span class="block text-4xl font-bold text-[#00C2FF]">10+</span>
+                            <span class="text-sm text-slate-400" data-i18n="stat-proj">Projets Livrés</span>
+                        </div>
+                    </div>
+
+                    <p class="text-xs text-slate-500 italic pt-2">« L'excellence n'est pas un acte, c'est une habitude. Chaque ligne de code est pensée pour durer et performer. »</p>
+                </div>
+            </div>
+        </div>
+
+            <div class="mt-20 max-w-3xl mx-auto">
+                <h3 class="text-2xl font-bold text-white mb-10 border-l-4 border-[#E5A93B] pl-4 uppercase tracking-wide">
+                    Parcours scolaire & certifications
+                </h3>
+                
+                <div class="relative border-l-2 border-slate-800 ml-4 space-y-10">
+                    <div class="relative pl-8 group">
+                        <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#0B111E] border-2 border-[#00C2FF] shadow-[0_0_10px_rgba(0,194,255,0.8)] group-hover:bg-[#00C2FF] transition-all duration-300"></div>
+                        <h4 class="text-xl font-bold text-white group-hover:text-[#00C2FF] transition-colors">Licence en Informatique — ICT University</h4>
+                        <p class="text-sm text-[#E5A93B] font-medium mt-1">2022 — en cours</p>
+                    </div>
+                    <div class="relative pl-8 group">
+                        <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#0B111E] border-2 border-[#00C2FF] shadow-[0_0_10px_rgba(0,194,255,0.5)] group-hover:bg-[#00C2FF] transition-all duration-300"></div>
+                        <h4 class="text-xl font-bold text-white group-hover:text-[#00C2FF] transition-colors">Baccalauréat Scientifique — Lycée de BA Oumar</h4>
+                        <p class="text-sm text-slate-500 font-medium mt-1">2020</p>
+                    </div>
+                </div>
+            </div>
+
+    </section>
+
+    <section id="services" class="py-24 bg-slate-950/40 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl" data-i18n="services-title">Mes Services</h2>
+                <div class="h-1 w-20 bg-gradient-to-r from-[#E5A93B] to-[#00C2FF] mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+                <div class="p-8 rounded-2xl bg-[#0B111E] border border-slate-800 hover:border-[#E5A93B]/50 transition-all duration-300 group hover:-translate-y-2">
+                    <div class="w-12 h-12 rounded-xl bg-[#E5A93B]/10 flex items-center justify-center text-[#E5A93B] text-xl mb-6 group-hover:bg-[#E5A93B] group-hover:text-[#0B111E] transition-all duration-300"><i class="fa-solid fa-code"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-3" data-i18n="srv-fullstack-title">Full-Stack Web Development</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed" data-i18n="srv-fullstack-desc">Développement d'applications  de bout en bout en utilisant les architectures modernes (Python, Django, React).</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-[#0B111E] border border-slate-800 hover:border-[#00C2FF]/50 transition-all duration-300 group hover:-translate-y-2">
+                    <div class="w-12 h-12 rounded-xl bg-[#00C2FF]/10 flex items-center justify-center text-[#00C2FF] text-xl mb-6 group-hover:bg-[#00C2FF] group-hover:text-[#0B111E] transition-all duration-300"><i class="fa-solid fa-layer-group"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-3" data-i18n="srv-uiux-title">UI/UX & Web Design</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed" data-i18n="srv-uiux-desc">Conception de maquettes élégantes et d'interfaces web interactives et adaptées aux besoins de vos utilisateurs.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-[#0B111E] border border-slate-800 hover:border-[#E5A93B]/50 transition-all duration-300 group hover:-translate-y-2">
+                    <div class="w-12 h-12 rounded-xl bg-[#E5A93B]/10 flex items-center justify-center text-[#E5A93B] text-xl mb-6 group-hover:bg-[#E5A93B] group-hover:text-[#0B111E] transition-all duration-300"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-3" data-i18n="srv-app-title">App Design & Development</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed" data-i18n="srv-app-desc">Création d'applications mobiles ergonomiques et performantes pour captiver votre public en déplacement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 bg-[#0B111E] border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl" data-i18n="skills-title">Mes Compétences</h2>
+                <div class="h-1 w-20 bg-gradient-to-r from-[#E5A93B] to-[#00C2FF] mx-auto mt-4 rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div class="space-y-6">
+                    <h3 class="text-xl font-bold text-white mb-6 border-l-4 border-[#00C2FF] pl-3" data-i18n="skills-tech">Expertise Technique</h3>
+                    <div class="space-y-5">
+                        <div>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span class="text-slate-300">HTML5 & CSS3 / Tailwind CSS</span><span class="text-[#00C2FF]">90%</span></div>
+                            <div class="w-full bg-slate-800/60 h-2 rounded-full overflow-hidden">
+                                <div class="progress-bar-fill bg-[#00C2FF] h-full rounded-full transition-all duration-1000 ease-out" style="width: 0%" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span class="text-slate-300">Python & Django / HTMX Architecture</span><span class="text-[#E5A93B]">80%</span></div>
+                            <div class="w-full bg-slate-800/60 h-2 rounded-full overflow-hidden">
+                                <div class="progress-bar-fill bg-[#E5A93B] h-full rounded-full transition-all duration-1000 ease-out" style="width: 0%" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span class="text-slate-300">Java & JavaScript / React Framework</span><span class="text-[#00C2FF]">65%</span></div>
+                            <div class="w-full bg-slate-800/60 h-2 rounded-full overflow-hidden">
+                                <div class="progress-bar-fill bg-[#00C2FF] h-full rounded-full transition-all duration-1000 ease-out" style="width: 0%" data-width="65%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span class="text-slate-300">Docker & Kubernetes / DevOps / VPS</span><span class="text-[#E5A93B]">50%</span></div>
+                            <div class="w-full bg-slate-800/60 h-2 rounded-full overflow-hidden">
+                                <div class="progress-bar-fill bg-[#E5A93B] h-full rounded-full transition-all duration-1000 ease-out" style="width: 0%" data-width="50%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-8 border-l-4 border-[#E5A93B] pl-3" data-i18n="skills-prof">Compétences Professionnelles</h3>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
+                        <div class="space-y-2">
+                            <div class="relative w-20 h-20 mx-auto flex items-center justify-center rounded-full border-4 border-[#E5A93B] border-t-transparent"><span class="text-sm font-bold text-white">80%</span></div>
+                            <p class="text-xs text-slate-400 uppercase tracking-wider pt-2" data-i18n="soft-crea">Créativité</p>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="relative w-20 h-20 mx-auto flex items-center justify-center rounded-full border-4 border-[#00C2FF] border-t-transparent"><span class="text-sm font-bold text-white">95%</span></div>
+                            <p class="text-xs text-slate-400 uppercase tracking-wider pt-2" data-i18n="soft-comm">Communication</p>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="relative w-20 h-20 mx-auto flex items-center justify-center rounded-full border-4 border-[#E5A93B] border-t-transparent"><span class="text-sm font-bold text-white">95%</span></div>
+                            <p class="text-xs text-slate-400 uppercase tracking-wider pt-2" data-i18n="soft-prob">Résolution</p>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="relative w-20 h-20 mx-auto flex items-center justify-center rounded-full border-4 border-[#00C2FF] border-t-transparent"><span class="text-sm font-bold text-white">80%</span></div>
+                            <p class="text-xs text-slate-400 uppercase tracking-wider pt-2" data-i18n="soft-team">Équipe</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 bg-slate-950/40 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl" data-i18n="projects-title">Projets Récents</h2>
+                <div class="h-1 w-20 bg-gradient-to-r from-[#E5A93B] to-[#00C2FF] mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="rounded-2xl bg-[#0B111E] border border-slate-800 overflow-hidden hover:border-[#00C2FF]/50 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="relative aspect-video bg-slate-900 flex items-center justify-center overflow-hidden border-b border-slate-800">
+                            <img src="assets/images/schoolink.png" alt="SCHOOLINK" class="w-full h-full object-cover">
+                            <span class="absolute top-3 right-3 text-xs bg-[#00C2FF]/10 text-[#00C2FF] border border-[#00C2FF]/30 px-2 py-1 rounded">Mobile App</span>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <h3 class="text-xl font-bold text-white">SCHOOLINK</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed" data-i18n="proj-schoolink-desc">Application mobile de géolocalisation et de centralisation des universités environnantes, incluant tarifs, formations et critères d'admission.</p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0"><div class="flex flex-wrap gap-2 text-xs text-slate-400 font-medium"><span class="bg-slate-900 px-2 py-1 rounded border border-slate-800">React Native</span><span class="bg-slate-900 px-2 py-1 rounded border border-slate-800">Django</span></div></div>
+                </div>
+                <div class="rounded-2xl bg-[#0B111E] border border-slate-800 overflow-hidden hover:border-[#E5A93B]/50 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="relative aspect-video bg-slate-900 flex items-center justify-center overflow-hidden border-b border-slate-800">
+                            <img src="assets/images/talenlink.png" alt="TALENLINK" class="w-full h-full object-cover">
+                            <span class="absolute top-3 right-3 text-xs bg-[#E5A93B]/10 text-[#E5A93B] border border-[#E5A93B]/30 px-2 py-1 rounded">Web & Mobile</span>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <h3 class="text-xl font-bold text-white">TALENLINK</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed" data-i18n="proj-talenlink-desc">Plateforme de mise en relation de profils tech et créatifs pour accélérer la formation d'équipes et la réalisation de projets complexes.</p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0"><div class="flex flex-wrap gap-2 text-xs text-slate-400 font-medium"><span class="bg-slate-900 px-2 py-1 rounded border border-slate-800">React</span><span class="bg-slate-900 px-2 py-1 rounded border border-slate-800">Tailwind CSS</span><span class="bg-slate-900 px-2 py-1 rounded border border-slate-800">Python</span></div></div>
+                </div>
+                <div class="rounded-2xl bg-[#0B111E] border border-slate-800 overflow-hidden hover:border-[#00C2FF]/50 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="relative aspect-video bg-slate-900 flex items-center justify-center overflow-hidden border-b border-slate-800">
+                            <img src="assets/images/eventbook.png" alt="EVENTBOOK" class="w-full h-full object-cover">
+                            <span class="absolute top-3 right-3 text-xs bg-[#00C2FF]/10 text-[#00C2FF] border border-[#00C2FF]/30 px-2 py-1 rounded">Web Application</span>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <h3 class="text-xl font-bold text-white">EVENTBOOK</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed" data-i18n="proj-eventbook-desc">Application web immersive de découverte, réservation et gestion complète d'événements géolocalisés par secteur d’activité.</p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0"><div class="flex flex-wrap gap-2 text-xs text-slate-400 font-medium"><span class="bg-slate-900 px-2 py-1 rounded border border-slate-800">Django</span><span class="bg-slate-900 px-2 py-1 rounded border border-slate-800">HTMX</span><span class="bg-slate-900 px-2 py-1 rounded border border-slate-800">Tailwind</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="py-24 bg-[#0B111E] border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl" data-i18n="contact-title">Contactez-Moi</h2>
+                <div class="h-1 w-20 bg-gradient-to-r from-[#E5A93B] to-[#00C2FF] mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <h3 class="text-2xl font-bold text-white" data-i18n="contact-subtitle">Discutons de votre projet</h3>
+                    <p class="text-slate-400 leading-relaxed" data-i18n="contact-desc">Disponible pour des opportunités ambitieuses de développement ou des collaborations techniques.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4"><div class="w-10 h-10 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-[#E5A93B]/90"><i class="fa-solid fa-envelope"></i></div><span class="text-slate-300 font-medium">enrickminko@gmail.com</span></div>
+                        <div class="flex items-center space-x-4"><div class="w-10 h-10 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-[#00C2FF]"><i class="fa-solid fa-location-dot"></i></div><span class="text-slate-300 font-medium" data-i18n="contact-loc">Yaoundé, Cameroun / À distance</span></div>
+                    </div>
+                </div>
+                <form id="contact-form" class="space-y-4 bg-slate-900/30 p-8 rounded-2xl border border-slate-800/80">
+                    <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <input type="text" name="name" placeholder="Votre Nom / Entreprise" class="w-full bg-[#0B111E] border border-slate-800 focus:border-[#00C2FF] rounded-xl px-4 py-3 text-sm text-white outline-none transition-colors" required>
+                        <input type="email" name="email" placeholder="Votre Email" class="w-full bg-[#0B111E] border border-slate-800 focus:border-[#00C2FF] rounded-xl px-4 py-3 text-sm text-white outline-none transition-colors" required>
+                    </div>
+                    <input type="text" name="subject" placeholder="Objet du message" class="w-full bg-[#0B111E] border border-slate-800 focus:border-[#00C2FF] rounded-xl px-4 py-3 text-sm text-white outline-none transition-colors" required>
+                    <textarea name="message" placeholder="Détails de votre projet ou proposition..." rows="5" class="w-full bg-[#0B111E] border border-slate-800 focus:border-[#00C2FF] rounded-xl px-4 py-3 text-sm text-white outline-none transition-colors resize-none" required></textarea>
+                    
+                    <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-[#E5A93B] to-[#F3B340] text-[#0B111E] font-bold hover:shadow-[0_0_20px_rgba(229,169,59,0.3)] transition-all duration-300 cursor-pointer">
+                        Envoyer le message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="border-t border-slate-900 py-8 bg-slate-950/80 text-center text-sm text-slate-500">
+        <p>Developed with love by Enrick Schneider © 2026</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
